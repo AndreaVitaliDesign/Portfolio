@@ -5,8 +5,8 @@
   "projects": [
     {
       "id": "banana",
-      "title": "Banana",
-      "subtitle": "Modello 3D interattivo",
+      "title": "POLICRIT",
+      "subtitle": "Criterium-style Bike Race",
       "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
       "model": {
         "kind": "builtin",
@@ -65,14 +65,14 @@
           "link": ""
         }
       ],
-      "pageTitle": "Banana",
-      "pageSubtitle": "Pagina del progetto",
+      "pageTitle": "",
+      "pageSubtitle": "",
       "pageDescription": "Testo esteso del progetto: racconta qui contesto, processo e risultati. Si modifica dall'admin, separato dal testo della home."
     },
     {
       "id": "mela",
-      "title": "Mela",
-      "subtitle": "Modello 3D interattivo",
+      "title": "CirconValley Bikes",
+      "subtitle": "The biggest cycling community in Milan",
       "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
       "model": {
         "kind": "builtin",
