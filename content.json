@@ -1,0 +1,164 @@
+{
+  "site": {
+    "title": "Portfolio AndreVita"
+  },
+  "projects": [
+    {
+      "id": "banana",
+      "title": "Banana",
+      "subtitle": "Modello 3D interattivo",
+      "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
+      "model": {
+        "kind": "builtin",
+        "name": "banana"
+      },
+      "dragDir": -1,
+      "images": [
+        {
+          "src": "assets/images/placeholder-01.jpg",
+          "text": "Testo di esempio per l'immagine 1: si modifica dall'admin.",
+          "link": "https://example.com"
+        },
+        {
+          "src": "assets/images/placeholder-02.jpg",
+          "text": "Testo di esempio per l'immagine 2: si modifica dall'admin.",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-03.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-04.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-05.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-06.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-07.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-08.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-09.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-10.jpg",
+          "text": "",
+          "link": ""
+        }
+      ],
+      "pageTitle": "Banana",
+      "pageSubtitle": "Pagina del progetto",
+      "pageDescription": "Testo esteso del progetto: racconta qui contesto, processo e risultati. Si modifica dall'admin, separato dal testo della home."
+    },
+    {
+      "id": "mela",
+      "title": "Mela",
+      "subtitle": "Modello 3D interattivo",
+      "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
+      "model": {
+        "kind": "builtin",
+        "name": "apple"
+      },
+      "dragDir": -1,
+      "images": [
+        {
+          "src": "assets/images/placeholder-06.jpg",
+          "text": "Testo di esempio per l'immagine 1: si modifica dall'admin.",
+          "link": "https://example.com"
+        },
+        {
+          "src": "assets/images/placeholder-07.jpg",
+          "text": "Testo di esempio per l'immagine 2: si modifica dall'admin.",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-08.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-09.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-10.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-01.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-02.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-03.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-04.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/placeholder-05.jpg",
+          "text": "",
+          "link": ""
+        }
+      ],
+      "pageTitle": "Mela",
+      "pageSubtitle": "Pagina del progetto",
+      "pageDescription": "Testo esteso del progetto: racconta qui contesto, processo e risultati. Si modifica dall'admin, separato dal testo della home."
+    }
+  ],
+  "contacts": {
+    "title": "Contatti",
+    "note": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "blocks": [
+      {
+        "label": "Studio",
+        "lines": [
+          "Lorem ipsum dolor sit amet",
+          "consectetur adipiscing elit"
+        ]
+      },
+      {
+        "label": "Email",
+        "lines": [
+          "lorem@ipsum.it"
+        ]
+      },
+      {
+        "label": "Telefono",
+        "lines": [
+          "+39 000 000 0000"
+        ]
+      }
+    ]
+  }
+}
