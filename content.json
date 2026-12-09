@@ -9,8 +9,12 @@
       "subtitle": "Criterium-style Bike Race",
       "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
       "model": {
-        "kind": "builtin",
-        "name": "banana"
+        "kind": "logo",
+        "src": "assets/models/banana-mxg6xsfdwh1p/vettoriale_cvb-lisciato.png",
+        "name": "vettoriale_cvb-lisciato.png",
+        "files": [
+          "assets/models/banana-mxg6xsfdwh1p/vettoriale_cvb-lisciato.png"
+        ]
       },
       "dragDir": -1,
       "images": [
