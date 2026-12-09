@@ -10,10 +10,10 @@
       "description": "The only bicycle race in Milan since REDHOOK.",
       "model": {
         "kind": "logo",
-        "src": "assets/models/banana-mxg6xsfdwh1p/vettoriale_cvb-lisciato.png",
-        "name": "vettoriale_cvb-lisciato.png",
+        "src": "assets/models/banana-mxg980x7npkd/LOGO-POLICRIT.png",
+        "name": "LOGO-POLICRIT.png",
         "files": [
-          "assets/models/banana-mxg6xsfdwh1p/vettoriale_cvb-lisciato.png"
+          "assets/models/banana-mxg980x7npkd/LOGO-POLICRIT.png"
         ]
       },
       "dragDir": -1,
