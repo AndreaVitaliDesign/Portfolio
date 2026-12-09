@@ -140,26 +140,20 @@
     }
   ],
   "contacts": {
-    "title": "Contatti",
-    "note": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "title": "Contacts",
+    "note": "",
     "blocks": [
       {
-        "label": "Studio",
+        "label": "Residency",
         "lines": [
-          "Lorem ipsum dolor sit amet",
-          "consectetur adipiscing elit"
+          "Milan",
+          "(but willing to move)"
         ]
       },
       {
         "label": "Email",
         "lines": [
-          "lorem@ipsum.it"
-        ]
-      },
-      {
-        "label": "Telefono",
-        "lines": [
-          "+39 000 000 0000"
+          "andreavitalidesign@gmail.com"
         ]
       }
     ]
