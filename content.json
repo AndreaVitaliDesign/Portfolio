@@ -57,7 +57,7 @@
       "id": "mela",
       "title": "CirconValley Bikes",
       "subtitle": "The biggest cycling community in Milan",
-      "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
+      "description": "Milan is a notoriously tough city towards cyclists. Convincing 700 people to join was no easy task.",
       "model": {
         "kind": "logo",
         "src": "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png",
@@ -68,26 +68,6 @@
       },
       "dragDir": -1,
       "images": [
-        {
-          "src": "assets/images/placeholder-06.jpg",
-          "text": "Testo di esempio per l'immagine 1: si modifica dall'admin.",
-          "link": "https://example.com"
-        },
-        {
-          "src": "assets/images/placeholder-07.jpg",
-          "text": "Testo di esempio per l'immagine 2: si modifica dall'admin.",
-          "link": ""
-        },
-        {
-          "src": "assets/images/placeholder-08.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/placeholder-09.jpg",
-          "text": "",
-          "link": ""
-        },
         {
           "src": "assets/images/placeholder-10.jpg",
           "text": "",
