@@ -85,9 +85,9 @@
     },
     {
       "id": "mela",
-      "title": "CirconValley Bikes",
+      "title": "Circon Valley Bikes",
       "subtitle": "The biggest cycling community in Milan",
-      "description": "Milan is a notoriously tough city towards cyclists. Convincing 700 people to join was no easy task.",
+      "description": "",
       "model": {
         "kind": "logo",
         "src": "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png",
