@@ -167,19 +167,24 @@
       "pageTitle": "",
       "pageSubtitle": "",
       "pageDescription": ""
+    },
+    {
+      "id": "progetto",
+      "title": "Nuovo progetto",
+      "subtitle": "Sottotitolo",
+      "description": "Descrizione del progetto.",
+      "model": {
+        "kind": "builtin",
+        "name": "banana"
+      },
+      "dragDir": -1,
+      "images": []
     }
   ],
   "contacts": {
     "title": "Contacts",
     "note": "",
     "blocks": [
-      {
-        "label": "Residency",
-        "lines": [
-          "Milan",
-          "(but willing to move)"
-        ]
-      },
       {
         "label": "Email",
         "lines": [
@@ -190,6 +195,12 @@
         "label": "LinkedIn",
         "lines": [
           "https://www.linkedin.com/in/andrea-vitali-740183267/"
+        ]
+      },
+      {
+        "label": "Residency",
+        "lines": [
+          "Milan, but willing to move"
         ]
       }
     ]
