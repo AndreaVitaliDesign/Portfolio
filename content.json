@@ -165,14 +165,14 @@
         }
       ],
       "pageTitle": "",
-      "pageSubtitle": "",
+      "pageSubtitle": "Milan is a notoriously tough city towards cyclists. Convincing 700 people to join is no easy feat.",
       "pageDescription": ""
     },
     {
       "id": "progetto",
       "title": "NOS",
       "subtitle": "The first italian Media Political Party",
-      "description": "Modern politics require knowing how to talk in the modern main square of society: social media.",
+      "description": "",
       "model": {
         "kind": "logo",
         "src": "assets/models/progetto-mxg9vxmr4d6r/LOGO-NOS.png",
@@ -182,7 +182,8 @@
         ]
       },
       "dragDir": -1,
-      "images": []
+      "images": [],
+      "pageSubtitle": "Modern politics require knowing how to talk in the modern main square of society: social media."
     }
   ],
   "contacts": {
