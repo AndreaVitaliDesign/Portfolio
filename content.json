@@ -6,7 +6,7 @@
     {
       "id": "banana",
       "title": "POLICRIT",
-      "subtitle": "Criterium-style Bike Race",
+      "subtitle": "",
       "description": "The only bicycle race in Milan since REDHOOK.",
       "model": {
         "kind": "logo",
@@ -86,8 +86,8 @@
     {
       "id": "mela",
       "title": "Circon Valley Bikes",
-      "subtitle": "The biggest cycling community in Milan",
-      "description": "",
+      "subtitle": "",
+      "description": "The biggest cycling community in Milan",
       "model": {
         "kind": "logo",
         "src": "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png",
