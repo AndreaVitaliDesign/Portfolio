@@ -19,52 +19,32 @@
       "dragDir": -1,
       "images": [
         {
-          "src": "assets/images/placeholder-01.jpg",
-          "text": "Testo di esempio per l'immagine 1: si modifica dall'admin.",
-          "link": "https://example.com"
-        },
-        {
-          "src": "assets/images/placeholder-02.jpg",
-          "text": "Testo di esempio per l'immagine 2: si modifica dall'admin.",
+          "src": "assets/images/banana-mxg6yj45qhry.jpg",
+          "text": "Our volunteers, without which we wouldn't have been able to organise the race.",
           "link": ""
         },
         {
-          "src": "assets/images/placeholder-03.jpg",
+          "src": "assets/images/banana-mxg6yk2vx2wd.jpg",
           "text": "",
           "link": ""
         },
         {
-          "src": "assets/images/placeholder-04.jpg",
+          "src": "assets/images/banana-mxg6yjchd1lf.jpg",
           "text": "",
           "link": ""
         },
         {
-          "src": "assets/images/placeholder-05.jpg",
+          "src": "assets/images/banana-mxg6yjfbtbf5.jpg",
+          "text": "The instagram page has a reach of more than 1 million users during raceday.",
+          "link": "https://www.instagram.com/policrit/?hl=it"
+        },
+        {
+          "src": "assets/images/banana-mxg6yjnvnf85.jpg",
           "text": "",
           "link": ""
         },
         {
-          "src": "assets/images/placeholder-06.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/placeholder-07.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/placeholder-08.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/placeholder-09.jpg",
-          "text": "",
-          "link": ""
-        },
-        {
-          "src": "assets/images/placeholder-10.jpg",
+          "src": "assets/images/banana-mxg6yk7jegis.jpg",
           "text": "",
           "link": ""
         }
@@ -79,8 +59,12 @@
       "subtitle": "The biggest cycling community in Milan",
       "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
       "model": {
-        "kind": "builtin",
-        "name": "apple"
+        "kind": "logo",
+        "src": "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png",
+        "name": "vettoriale_cvb-lisciato.png",
+        "files": [
+          "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png"
+        ]
       },
       "dragDir": -1,
       "images": [
