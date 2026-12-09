@@ -170,12 +170,16 @@
     },
     {
       "id": "progetto",
-      "title": "Nuovo progetto",
-      "subtitle": "Sottotitolo",
+      "title": "NOS",
+      "subtitle": "The first italian Media Political Party",
       "description": "Descrizione del progetto.",
       "model": {
-        "kind": "builtin",
-        "name": "banana"
+        "kind": "logo",
+        "src": "assets/models/progetto-mxg9vxmr4d6r/LOGO-NOS.png",
+        "name": "LOGO-NOS.png",
+        "files": [
+          "assets/models/progetto-mxg9vxmr4d6r/LOGO-NOS.png"
+        ]
       },
       "dragDir": -1,
       "images": []
