@@ -5,7 +5,7 @@
   "projects": [
     {
       "id": "banana",
-      "title": "POLICRIT",
+      "title": "POLICRIT®",
       "subtitle": "",
       "description": "The only bicycle race in Milan since REDHOOK.",
       "model": {
@@ -85,7 +85,7 @@
     },
     {
       "id": "mela",
-      "title": "Circon Valley Bikes",
+      "title": "Circon Valley®",
       "subtitle": "",
       "description": "The biggest cycling community in Milan",
       "model": {
