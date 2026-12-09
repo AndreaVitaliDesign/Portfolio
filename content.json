@@ -171,14 +171,14 @@
     {
       "id": "progetto",
       "title": "NOS",
-      "subtitle": "The first italian Media Political Party",
-      "description": "",
+      "subtitle": "",
+      "description": "The first italian Media Political Party",
       "model": {
         "kind": "logo",
-        "src": "assets/models/progetto-mxg9vxmr4d6r/LOGO-NOS.png",
+        "src": "assets/models/progetto-mxgbkd3zee5u/LOGO-NOS.png",
         "name": "LOGO-NOS.png",
         "files": [
-          "assets/models/progetto-mxg9vxmr4d6r/LOGO-NOS.png"
+          "assets/models/progetto-mxgbkd3zee5u/LOGO-NOS.png"
         ]
       },
       "dragDir": -1,
