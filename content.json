@@ -7,7 +7,7 @@
       "id": "banana",
       "title": "POLICRIT",
       "subtitle": "Criterium-style Bike Race",
-      "description": "Placeholder del progetto: una breve descrizione di cosa hai fatto, con quali strumenti e qual era l'obiettivo.",
+      "description": "The only bicycle race in Milan since REDHOOK.",
       "model": {
         "kind": "logo",
         "src": "assets/models/banana-mxg6xsfdwh1p/vettoriale_cvb-lisciato.png",
@@ -51,7 +51,7 @@
       ],
       "pageTitle": "",
       "pageSubtitle": "",
-      "pageDescription": "Testo esteso del progetto: racconta qui contesto, processo e risultati. Si modifica dall'admin, separato dal testo della home."
+      "pageDescription": ""
     },
     {
       "id": "mela",
@@ -119,9 +119,9 @@
           "link": ""
         }
       ],
-      "pageTitle": "Mela",
-      "pageSubtitle": "Pagina del progetto",
-      "pageDescription": "Testo esteso del progetto: racconta qui contesto, processo e risultati. Si modifica dall'admin, separato dal testo della home."
+      "pageTitle": "",
+      "pageSubtitle": "",
+      "pageDescription": ""
     }
   ],
   "contacts": {
