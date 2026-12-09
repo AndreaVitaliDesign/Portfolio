@@ -182,7 +182,18 @@
         ]
       },
       "dragDir": -1,
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/progetto-mxglhiq4lbpn.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-mxglhiqpgh58.jpg",
+          "text": "",
+          "link": ""
+        }
+      ],
       "pageSubtitle": "Modern politics require knowing how to talk in the modern main square of society: social media."
     }
   ],
