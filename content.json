@@ -196,6 +196,18 @@
       ],
       "pageSubtitle": "Modern politics require knowing how to talk in the modern main square of society: social media.",
       "pageDescription": "At NOS I was full time Communication Designer. The party attracted significant public attention with more than 50,000 followers on Instagram. I managed the creation of two daily Instagram posts and all graphical aspects of the company such as website interfaces, media campaigns, printed materials and event design. The months spent there taught me how to work in a fast-paced environment, meet deadlines and fix problems on the fly."
+    },
+    {
+      "id": "progetto-2",
+      "title": "REPAIR CAFé",
+      "subtitle": "",
+      "description": "Guaranteeing the right to repair.",
+      "model": {
+        "kind": "builtin",
+        "name": "banana"
+      },
+      "dragDir": -1,
+      "images": []
     }
   ],
   "contacts": {
