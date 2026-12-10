@@ -207,7 +207,13 @@
         "name": "banana"
       },
       "dragDir": -1,
-      "images": []
+      "images": [
+        {
+          "src": "assets/images/progetto-2-mxhkfu4kem5t.jpg",
+          "text": "",
+          "link": ""
+        }
+      ]
     }
   ],
   "contacts": {
