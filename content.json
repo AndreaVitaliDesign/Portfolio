@@ -6,8 +6,8 @@
     {
       "id": "banana",
       "title": "POLICRIT",
-      "subtitle": "",
-      "description": "The only bicycle race in Milan since REDHOOK.",
+      "subtitle": "The only bicycle race in Milan since REDHOOK.",
+      "description": "Co-Funder, Art Director, Event organizer.",
       "model": {
         "kind": "logo",
         "src": "assets/models/banana-mxg980x7npkd/LOGO-POLICRIT.png",
@@ -86,8 +86,8 @@
     {
       "id": "mela",
       "title": "Circon Valley",
-      "subtitle": "",
-      "description": "The biggest cycling community in Milan",
+      "subtitle": "The biggest cycling community in Milan",
+      "description": "Co-Funder, Event Organizer, Art Director.",
       "model": {
         "kind": "logo",
         "src": "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png",
@@ -171,8 +171,8 @@
     {
       "id": "progetto",
       "title": "NOS",
-      "subtitle": "",
-      "description": "The first italian Media Political Party",
+      "subtitle": "The first italian Media Political Party",
+      "description": "Communication Designer, Art Director.",
       "model": {
         "kind": "logo",
         "src": "assets/models/progetto-mxgbkd3zee5u/LOGO-NOS.png",
