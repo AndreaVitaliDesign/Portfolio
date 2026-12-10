@@ -203,8 +203,12 @@
       "subtitle": "",
       "description": "Guaranteeing the right to repair.",
       "model": {
-        "kind": "builtin",
-        "name": "banana"
+        "kind": "logo",
+        "src": "assets/models/progetto-2-mxhrz6q5sv3o/LOGO-REPAIR-CAF-.png",
+        "name": "LOGO-REPAIR-CAF-.png",
+        "files": [
+          "assets/models/progetto-2-mxhrz6q5sv3o/LOGO-REPAIR-CAF-.png"
+        ]
       },
       "dragDir": -1,
       "images": [
