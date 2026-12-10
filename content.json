@@ -90,10 +90,10 @@
       "description": "Co-Funder, Event Organizer, Art Director.",
       "model": {
         "kind": "logo",
-        "src": "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png",
-        "name": "vettoriale_cvb-lisciato.png",
+        "src": "assets/models/mela-mxhshopijm4y/LOGO-CVB.png",
+        "name": "LOGO-CVB.png",
         "files": [
-          "assets/models/mela-mxg6y56ro11e/vettoriale_cvb-lisciato.png"
+          "assets/models/mela-mxhshopijm4y/LOGO-CVB.png"
         ]
       },
       "dragDir": -1,
