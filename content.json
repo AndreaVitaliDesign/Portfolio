@@ -4,6 +4,89 @@
   },
   "projects": [
     {
+      "id": "progetto-3",
+      "title": "CVB Apparel",
+      "subtitle": "Designing sports apparel from scratch.",
+      "description": "Apparel Designer.",
+      "model": {
+        "kind": "builtin",
+        "name": "banana"
+      },
+      "dragDir": -1,
+      "images": [
+        {
+          "src": "assets/images/progetto-3-mxszdaqa2fvv.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszfovvr1mr.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszfp00tquu.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszfp3dgtlg.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszgrur30bf.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszhjw1amyo.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszhjzssn3a.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxsznqc4lpvi.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxsznqd7k8f3.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxsznqea7qc8.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxsznqf6br4m.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszp08r3g8n.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszp03gzgnp.jpg",
+          "text": "",
+          "link": ""
+        },
+        {
+          "src": "assets/images/progetto-3-mxszozzhxnrr.jpg",
+          "text": "",
+          "link": ""
+        }
+      ]
+    },
+    {
       "id": "banana",
       "title": "POLICRIT",
       "subtitle": "The only bicycle race in Milan since REDHOOK.",
