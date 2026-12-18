@@ -16,12 +16,12 @@
       "images": [
         {
           "src": "assets/images/progetto-3-mxszdaqa2fvv.jpg",
-          "text": "",
+          "text": "The Blue Delft Body was inspired by the Delft ceramics.",
           "link": ""
         },
         {
           "src": "assets/images/progetto-3-mxszfovvr1mr.jpg",
-          "text": "",
+          "text": "We offer a variety of optionals that each member can choose to customize their product.",
           "link": ""
         },
         {
@@ -36,7 +36,7 @@
         },
         {
           "src": "assets/images/progetto-3-mxszgrur30bf.jpg",
-          "text": "",
+          "text": "We recently had one of our members become world champion in the paralimpic athletes cathegory for road cycling. We specially made him a custom skinsuit.",
           "link": ""
         },
         {
@@ -84,7 +84,8 @@
           "text": "",
           "link": ""
         }
-      ]
+      ],
+      "pageDescription": "Designing sports apparel has become one of the main time-consuming task in running CVB. Working closely with our manufacturer, we started with simple jerseys and worked our way up to full-body skinsuits which are now entering their third iteration. The challenge of creating the perfect fit, with the right fabric on the widest range possible of bodies is thrilling work. We gather feedback from our community to ensure their happiness with the product. We order only what we need with a pre-order style method. I make the designs myself, working together with my team mates. "
     },
     {
       "id": "banana",
@@ -188,7 +189,7 @@
         },
         {
           "src": "assets/images/mela-mxt0ck6ire1x.jpg",
-          "text": "",
+          "text": "The community supports its athletes by going to their races, here in Brescia.",
           "link": ""
         },
         {
