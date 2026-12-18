@@ -120,7 +120,7 @@ function makeTextTexture(text, color, aspect) {
   const canvas = document.createElement('canvas');
   canvas.width = W; canvas.height = H;
   const ctx = canvas.getContext('2d');
-  const family = '"Helvetica Neue", Helvetica, Arial, sans-serif';
+  const family = (getComputedStyle(document.documentElement).getPropertyValue('--font') || '').trim() || '"Helvetica Neue", Helvetica, Arial, sans-serif';   // font del sito
   let px = H * 0.78;
   ctx.font = `700 ${px}px ${family}`;
   const maxW = W * 0.92;
