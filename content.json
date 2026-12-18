@@ -9,8 +9,12 @@
       "subtitle": "Designing sports apparel from scratch.",
       "description": "Apparel Designer.",
       "model": {
-        "kind": "builtin",
-        "name": "banana"
+        "kind": "logo",
+        "src": "assets/models/progetto-3-mxt0uz7x1ml2/3d-apparel-cvb.png",
+        "name": "3d-apparel-cvb.png",
+        "files": [
+          "assets/models/progetto-3-mxt0uz7x1ml2/3d-apparel-cvb.png"
+        ]
       },
       "dragDir": -1,
       "images": [
