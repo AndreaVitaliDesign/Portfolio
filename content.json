@@ -1,6 +1,10 @@
 {
   "site": {
-    "title": "Portfolio AndreaVitali"
+    "title": "Portfolio AndreaVitali",
+    "font": {
+      "src": "assets/fonts/font-mxt2e46n4saz.ttf",
+      "name": "Broadsheet Regular.ttf"
+    }
   },
   "projects": [
     {
